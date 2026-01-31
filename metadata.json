@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BoiChitro AI - Smart Document RAG Assistant",
+  "description": "A premium professional AI-powered document assistant that uses RAG concepts to process books, PDFs, and images. It allows users to upload materials and ask specific questions based only on the provided context.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
